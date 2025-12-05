@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplicación interactiva para graficar ecuaciones paramétricas y funciones vectoriales">
+    <meta name="theme-color" content="#007bff">
+    <title>Ecuaciones Paramétricas - Aplicación Interactiva</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' fill='%23007bff'>f</text></svg>">
+    
+    <!-- Librerías externas -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/11.11.0/math.min.js"></script>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    
+    <!-- Scripts de la aplicación -->
+    <script src="js/sw-registration.js" defer></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1> Ecuaciones Paramétricas y Funciones Vectoriales</h1>
+        <nav>
+            <ul>
+                <li><a href="#teoria">Teoría</a></li>
+                <li><a href="#graficacion">Graficación</a></li>
+                <li><a href="#contexto">Problema</a></li>
+                <li><a href="#reporte">Reporte</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="teoria">
+            <h2> Teoría Fundamental</h2>
+            <div id="teoria-content">
+                <!-- Contenido cargado dinámicamente -->
+            </div>
+        </section>
+        
+        <section id="graficacion">
+            <h2> Graficación de Ecuaciones Paramétricas</h2>
+            <div id="graficacion-content">
+                <div class="input-group">
+                    <input type="text" id="x-input" placeholder="x(t) - Ej: cos(t)" aria-label="Función x(t)">
+                    <input type="text" id="y-input" placeholder="y(t) - Ej: sin(t)" aria-label="Función y(t)">
+                    <input type="number" id="t-min" placeholder="t mínimo" value="0" aria-label="Valor mínimo de t">
+                    <input type="number" id="t-max" placeholder="t máximo" value="6.28" aria-label="Valor máximo de t">
+                </div>
+                <div class="button-group">
+                    <button id="graficar-btn" aria-label="Generar gráfica con los parámetros ingresados">Graficar</button>
+                    <button id="ejemplo-btn" aria-label="Cargar un ejemplo predefinido aleatorio">Cargar Ejemplo</button>
+                    <button id="descargar-grafica-btn" aria-label="Descargar la gráfica como imagen PNG">Descargar Gráfica</button>
+                </div>
+                <div id="grafica" role="img" aria-label="Gráfica de la ecuación paramétrica"></div>
+            </div>
+        </section>
+        
+        <section id="contexto">
+            <h2> Contexto del Problema</h2>
+            <textarea id="contexto-input" placeholder="Describe el problema, condiciones iniciales, aplicación, etc..." aria-label="Descripción del problema"></textarea>
+            <input type="text" id="autor-input" placeholder="Nombre del autor" aria-label="Autor">
+            <input type="date" id="fecha-input" aria-label="Fecha de creación">
+            <button onclick="saveContext()" aria-label="Guardar los datos del contexto">Guardar Contexto</button>
+        </section>
+        
+        <section id="reporte">
+            <h2> Reporte Ejecutivo</h2>
+            <p>Genera un reporte en PDF con toda la información de tu ecuación paramétrica, incluyendo la gráfica.</p>
+            <button id="generar-reporte-btn" aria-label="Generar reporte completo en formato PDF">Generar Reporte PDF</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Aplicación de Ecuaciones Paramétricas | Diseñado para estudiantes y profesionales de Matemáticas e Ingeniería</p>
+        <p>Desarrollado con <strong>Math.js</strong>, <strong>Plotly.js</strong> y <strong>jsPDF</strong></p>
+    </footer>
+    <script src="js/plot.js" defer></script>
+    <script src="js/report.js" defer></script>
+</body>
+</html>

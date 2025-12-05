@@ -1,0 +1,42 @@
+{
+  "title": "Proyecto de Ecuaciones Paramétricas",
+  "author": "Nombre del Autor",
+  "date": "2023-10-01",
+  "description": "Este es un proyecto de ejemplo que ilustra el uso de ecuaciones paramétricas y funciones vectoriales.",
+  "theory": {
+    "parametricEquations": {
+      "definition": "Las ecuaciones paramétricas son un conjunto de ecuaciones que expresan las coordenadas de un punto en el espacio como funciones de una o más variables independientes, llamadas parámetros.",
+      "applications": "Se utilizan en diversas áreas como la física, la ingeniería y la animación por computadora.",
+      "characteristics": "Permiten describir curvas y superficies de manera más flexible que las ecuaciones cartesianas.",
+      "examples": [
+        {
+          "equation": "x(t) = cos(t), y(t) = sin(t)",
+          "description": "Esta es la representación paramétrica de un círculo unitario."
+        }
+      ]
+    },
+    "vectorFunctions": {
+      "definition": "Las funciones vectoriales son funciones que asignan un vector a cada valor de una variable independiente.",
+      "applications": "Son fundamentales en el estudio de la física y la ingeniería, especialmente en el análisis de movimientos.",
+      "characteristics": "Permiten representar trayectorias en el espacio tridimensional.",
+      "examples": [
+        {
+          "equation": "r(t) = <t, t^2, t^3>",
+          "description": "Esta es una función vectorial que describe una curva en el espacio tridimensional."
+        }
+      ]
+    }
+  },
+  "context": {
+    "problemDescription": "Describa aquí el problema real que se está abordando con las ecuaciones paramétricas.",
+    "data": {
+      "projectName": "Ejemplo de Proyecto",
+      "author": "Nombre del Autor",
+      "date": "2023-10-01"
+    }
+  },
+  "report": {
+    "executiveSummary": "Este reporte presenta un análisis de las ecuaciones paramétricas y su aplicación en problemas reales.",
+    "conclusions": "Las ecuaciones paramétricas son herramientas poderosas para modelar situaciones del mundo real."
+  }
+}
